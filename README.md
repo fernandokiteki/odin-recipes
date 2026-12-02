@@ -25,5 +25,5 @@ The are some of the reasons why i think you will find this website useful:
 
 ## 5. Author
 
-fernandokiteki [Github](https://github.com/fernandokiteki/odin-recipes)
+[Github](https://github.com/fernandokiteki/odin-recipes)
 
